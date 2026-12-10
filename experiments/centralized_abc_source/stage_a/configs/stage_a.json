@@ -1,0 +1,39 @@
+{
+  "protocol_version": "stage_a_v1",
+  "seeds": [42, 52, 62, 72, 82],
+  "fixed_label_universe": "all 29 non-empty whitespace-normalized workbook categories",
+  "feature_budgets": {
+    "matched_budget": {
+      "A2": {"word_max_features": 1000, "char_max_features": 0},
+      "A3": {"word_max_features": 1000, "char_max_features": 0},
+      "A4": {"word_max_features": 500, "char_max_features": 500},
+      "A5": {"word_max_features": 500, "char_max_features": 500}
+    },
+    "equal_tuning": {
+      "A2": {"word_max_features": 4000, "char_max_features": 0},
+      "A3": {"word_max_features": 4000, "char_max_features": 0},
+      "A4": {"word_max_features": 4000, "char_max_features": 12000},
+      "A5": {"word_max_features": 4000, "char_max_features": 12000}
+    }
+  },
+  "logistic_grid": [
+    {"C": 0.1, "class_weight": null},
+    {"C": 0.1, "class_weight": "balanced"},
+    {"C": 1.0, "class_weight": null},
+    {"C": 1.0, "class_weight": "balanced"},
+    {"C": 10.0, "class_weight": null},
+    {"C": 10.0, "class_weight": "balanced"}
+  ],
+  "classifier": {
+    "type": "multiclass LogisticRegression",
+    "solver": "lbfgs",
+    "max_iter": 500,
+    "tolerance": 0.0001
+  },
+  "selection": {
+    "primary": "validation Macro F1",
+    "secondary": "validation accuracy",
+    "ties": "smaller C, then unweighted before balanced"
+  }
+}
+

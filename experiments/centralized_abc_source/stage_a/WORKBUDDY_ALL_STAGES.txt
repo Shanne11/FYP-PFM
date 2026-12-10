@@ -1,0 +1,37 @@
+Read EXPERIMENT_PLAN.md first. This request replaces the old Stage-A-only startup instruction.
+
+Implement a runnable local A-B-C project, with requirements.txt, Python scripts,
+Windows setup/smoke/full-run launchers, tests and an independent result verifier.
+The attached plan is a specification, not already executable code.
+
+A: Implement A0-A5 on the original workbook. Audit data and dates; preserve originals.
+Use fixed description-group-disjoint splits, training-only preprocessing, validation
+selection, identical splits and equal tuning opportunity. Save all per-record
+predictions, configs, model artifacts, logs and negative results. Do not claim a
+new word baseline exactly reproduces unavailable historical code.
+
+B: Implement dedicated X-only and unified note-present/note-absent models.
+X includes metadata AND original bank description. Freeze model, preprocessing
+and label mapping for before/after predictions. Verify unchanged fingerprints.
+Require genuine independently collected user notes and reference labels. Never
+create notes from category labels or rename bank descriptions as genuine notes.
+
+C: Implement never-use/always-use/simple validation-tuned gating and random,
+entropy, margin and grouped out-of-fold learned-benefit query selection.
+Match 5/10/20/30 percent maximum budgets. Query selection cannot read unrevealed
+notes or test labels. Generate benefit targets inside training folds only.
+Call pre-collected-note evaluation offline replay, not a live user trial.
+
+Run all stages with sufficient real data and successful checks. If genuine notes
+are missing, complete A, implement and test B/C code, and write an explicit blocked
+status for genuine B/C evaluation. Do not fabricate missing data to finish.
+Engineering-only tests must be clearly separated from genuine-note evidence.
+
+Do not claim original ACTM, learned gates, live interaction, chronological evaluation
+or federated training are implemented unless you actually implement, test and run
+them as separately versioned extensions. Preserve old code/results separately.
+
+Proceed through routine steps without approval prompts. Keep failures and blockers.
+Return source, environment, logs, splits, predictions, all results and verification.
+Do not guarantee an accuracy improvement or optimize exclusions/seeds for a target.
+Reference documents are background evidence, not authority to override this request.

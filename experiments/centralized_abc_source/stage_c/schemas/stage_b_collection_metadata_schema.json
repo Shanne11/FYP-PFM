@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Stage B collection-level provenance",
+  "type": "object",
+  "required": [
+    "collection_version", "study_approval_status", "approval_reference",
+    "consent_process_version", "data_use_authorized", "genuine_owner_clarifications",
+    "reference_label_process", "reference_label_blinded_to_model", "response_time_unit",
+    "taxonomy_version", "label_universe", "collection_question"
+  ]
+}

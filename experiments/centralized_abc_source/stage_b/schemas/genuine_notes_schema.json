@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Independently collected genuine Smart Note record",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "record_id",
+    "participant_id",
+    "note_text",
+    "note_status",
+    "question_type",
+    "response_time",
+    "collection_timestamp",
+    "selected_for_query",
+    "consent_status",
+    "reference_label",
+    "reference_label_status",
+    "reference_label_provenance"
+  ],
+  "properties": {
+    "record_id": {"type": "string", "minLength": 1},
+    "participant_id": {"type": "string", "minLength": 1},
+    "note_text": {"type": ["string", "null"]},
+    "note_status": {"enum": ["answered", "skipped", "unknown", "unconfirmed", "no_response"]},
+    "question_type": {"const": "purpose_clarification_v1"},
+    "response_time": {
+      "description": "Measured duration in the unit declared by collection metadata; never inferred from note length.",
+      "type": ["number", "null"],
+      "minimum": 0
+    },
+    "collection_timestamp": {"type": "string", "format": "date-time"},
+    "selected_for_query": {"type": "boolean"},
+    "consent_status": {"const": "consented"},
+    "reference_label": {"type": ["string", "null"]},
+    "reference_label_status": {
+      "enum": ["confirmed", "adjudicated", "disputed", "mixed_purpose", "excluded"]
+    },
+    "reference_label_provenance": {
+      "description": "Independent assessment/adjudication source, blind to model predictions.",
+      "type": ["string", "null"]
+    }
+  }
+}

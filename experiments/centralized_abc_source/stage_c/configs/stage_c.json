@@ -1,0 +1,15 @@
+{
+  "version": "stage_c_v1",
+  "evaluation_mode": "OFFLINE PRE-COLLECTED-NOTE REPLAY",
+  "seeds": [42, 52, 62, 72, 82],
+  "query_budgets": [0.05, 0.10, 0.20, 0.30],
+  "selectors": ["no_query", "random", "entropy", "margin", "learned_benefit"],
+  "gates": ["G0", "G1", "G2", "G3"],
+  "g2_g3_threshold_grid": [0.0, 0.25, 0.50, 0.75, 1.0],
+  "note_dropout": 0.5,
+  "classifier_C_grid": [0.1, 1.0, 10.0],
+  "classifier_class_weight_grid": [null, "balanced"],
+  "selector_features": ["base_confidence", "base_entropy", "base_top_two_margin", "metadata_missing_count"],
+  "outer_split": "participant and description-group connected-component disjoint 70/15/15",
+  "learned_benefit_training": "grouped out-of-fold predictions inside outer training partition only"
+}

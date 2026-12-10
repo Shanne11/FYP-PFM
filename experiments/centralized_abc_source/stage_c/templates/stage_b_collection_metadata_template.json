@@ -1,0 +1,14 @@
+{
+  "collection_version": "REPLACE_WITH_APPROVED_VERSION",
+  "study_approval_status": "NOT_APPROVED",
+  "approval_reference": "",
+  "consent_process_version": "",
+  "data_use_authorized": false,
+  "genuine_owner_clarifications": false,
+  "reference_label_process": "",
+  "reference_label_blinded_to_model": false,
+  "response_time_unit": "seconds",
+  "taxonomy_version": "",
+  "label_universe": [],
+  "collection_question": "What was this transaction mainly used for? Please describe the goods, service, or purpose briefly. You may skip if you do not remember."
+}
